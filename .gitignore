@@ -1,0 +1,4 @@
+.sfdx/
+.localDevServer/
+node_modules/
+.DS_Store
